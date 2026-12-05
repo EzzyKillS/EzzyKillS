@@ -32,9 +32,9 @@
 
   <!-- Account Overview Right Sub-column -->
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="248" y="58">⚡ <tspan dx="4">1115 Total Contributions</tspan></text>
-    <text x="248" y="80">📈 <tspan dx="4">1073 in Last 12 Months</tspan></text>
-    <text x="248" y="104">🔀 <tspan dx="4">228 Issues &amp; Pull Requests</tspan></text>
+    <text x="248" y="58">⚡ <tspan dx="4">1116 Total Contributions</tspan></text>
+    <text x="248" y="80">📈 <tspan dx="4">1074 in Last 12 Months</tspan></text>
+    <text x="248" y="104">🔀 <tspan dx="4">229 Issues &amp; Pull Requests</tspan></text>
     <text x="248" y="126">⭐ <tspan dx="4">7 Stargazers · 🍴 1 Active Forks</tspan></text>
     <text x="248" y="148">🌍 <tspan dx="4">Poland (Europe/Warsaw)</tspan></text>
   </g>
@@ -148,16 +148,16 @@
 
   
       <rect x="28" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="28" y="432.4" width="11" height="15.6" rx="3" fill="#006D32" />
-      <text x="33.5" y="428.4" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">88</text>
+      <rect x="28" y="432.5" width="11" height="15.5" rx="3" fill="#006D32" />
+      <text x="33.5" y="428.5" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">88</text>
       <text x="33.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Sun</text>
       <rect x="55" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="55" y="419.6" width="11" height="28.4" rx="3" fill="#26A641" />
-      <text x="60.5" y="415.6" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">160</text>
+      <rect x="55" y="419.7" width="11" height="28.3" rx="3" fill="#26A641" />
+      <text x="60.5" y="415.7" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">160</text>
       <text x="60.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Mon</text>
       <rect x="82" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="82" y="407.4" width="11" height="40.6" rx="3" fill="#39D353" />
-      <text x="87.5" y="403.4" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">229</text>
+      <rect x="82" y="407.5" width="11" height="40.5" rx="3" fill="#39D353" />
+      <text x="87.5" y="403.5" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">229</text>
       <text x="87.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Tue</text>
       <rect x="109" y="398" width="11" height="50" rx="3" fill="#131622" />
       <rect x="109" y="437.4" width="11" height="10.6" rx="3" fill="#006D32" />
@@ -168,12 +168,12 @@
       <text x="141.5" y="421.7" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">126</text>
       <text x="141.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Thu</text>
       <rect x="163" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="163" y="425.3" width="11" height="22.7" rx="3" fill="#26A641" />
-      <text x="168.5" y="421.3" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">128</text>
+      <rect x="163" y="425.4" width="11" height="22.6" rx="3" fill="#26A641" />
+      <text x="168.5" y="421.4" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">128</text>
       <text x="168.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Fri</text>
       <rect x="190" y="398" width="11" height="50" rx="3" fill="#131622" />
       <rect x="190" y="398.0" width="11" height="50.0" rx="3" fill="#39D353" />
-      <text x="195.5" y="394.0" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">282</text>
+      <text x="195.5" y="394.0" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">283</text>
       <text x="195.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Sat</text>
   
       <text x="234" y="398" class="sans" font-size="10.5" fill="#A9B1D6">JavaScript</text>
@@ -238,7 +238,7 @@
   <text x="476" y="31" class="sans" font-size="14" font-weight="700" fill="#58A6FF">📅 Contributions calendar</text>
 
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">3 days</tspan></tspan></text>
+    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">1 day</tspan></tspan></text>
     <text x="698" y="82">🏆 <tspan dx="4">Best streak: <tspan font-weight="700" fill="#58A6FF">11 days</tspan></tspan></text>
     <text x="698" y="104">📈 <tspan dx="4">~2.94 commits / day</tspan></text>
   </g>
@@ -439,7 +439,7 @@
     <polygon points="656.0,179.4 662.0,182.8 662.0,198.8 656.0,195.4" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,182.8 668.0,179.4 668.0,195.4 662.0,198.8" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,176.0 668.0,179.4 662.0,182.8 656.0,179.4" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="638.0,182.8 644.0,186.2 644.0,202.2 638.0,198.8" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,186.2 650.0,182.8 650.0,198.8 644.0,202.2" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,179.4 650.0,182.8 644.0,186.2 638.0,182.8" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="650.0,197.2 656.0,200.6 656.0,202.2 650.0,198.8" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="656.0,200.6 662.0,197.2 662.0,198.8 656.0,202.2" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="656.0,193.8 662.0,197.2 656.0,200.6 650.0,197.2" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
-    <polygon points="644.0,200.6 650.0,204.0 650.0,205.6 644.0,202.2" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,204.0 656.0,200.6 656.0,202.2 650.0,205.6" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,197.2 656.0,200.6 650.0,204.0 644.0,200.6" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="644.0,197.0 650.0,200.4 650.0,205.6 644.0,202.2" fill="#12471D" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,200.4 656.0,197.0 656.0,202.2 650.0,205.6" fill="#0C3214" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,193.6 656.0,197.0 650.0,200.4 644.0,197.0" fill="#196127" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
   </g>
 
   <g transform="translate(478, 224)">
@@ -523,20 +523,20 @@
   <text x="476" y="466" class="sans" font-size="14" font-weight="700" fill="#58A6FF">🎟️ Follow-up of issues and pull requests</text>
 
   <!-- Issues Follow-up -->
-  <text x="476" y="498" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Issues <tspan fill="#8B949E" font-weight="400" font-size="11">(116 total)</tspan></text>
-  <text x="874" y="498" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">80% resolved</text>
+  <text x="476" y="498" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Issues <tspan fill="#8B949E" font-weight="400" font-size="11">(117 total)</tspan></text>
+  <text x="874" y="498" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">79% resolved</text>
   
   <clipPath id="issuesClip">
     <rect x="476" y="514" width="398" height="10" rx="5" />
   </clipPath>
   <rect x="476" y="514" width="398" height="10" rx="5" fill="#161B22" />
   <g clip-path="url(#issuesClip)">
-    <rect x="476.0" y="514" width="78.9" height="10" fill="#238636" />
-    <rect x="554.9" y="514" width="319.1" height="10" fill="#8957E5" />
+    <rect x="476.0" y="514" width="81.6" height="10" fill="#238636" />
+    <rect x="557.6" y="514" width="316.4" height="10" fill="#8957E5" />
   </g>
   <g transform="translate(476, 540)" class="sans" font-size="11" fill="#8B949E">
     <circle cx="5" cy="-4" r="4" fill="#238636" />
-    <text x="14" y="0"><tspan fill="#C9D1D9" font-weight="600">23</tspan> Open</text>
+    <text x="14" y="0"><tspan fill="#C9D1D9" font-weight="600">24</tspan> Open</text>
     <circle cx="95" cy="-4" r="4" fill="#8957E5" />
     <text x="104" y="0"><tspan fill="#C9D1D9" font-weight="600">93</tspan> Closed / Completed</text>
     <circle cx="245" cy="-4" r="4" fill="#30363D" />
