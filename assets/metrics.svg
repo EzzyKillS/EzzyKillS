@@ -27,14 +27,14 @@
     <text x="26" y="80">👥 <tspan dx="4">Followed by 2 users</tspan></text>
     <text x="26" y="104" fill="#58A6FF" font-weight="600">📦 <tspan dx="4">11 Repositories (Public &amp; Private)</tspan></text>
     <text x="26" y="126">🏷️ <tspan dx="4">29 Releases · 242 MB Storage</tspan></text>
-    <text x="26" y="148">± <tspan dx="6" fill="#3FB950" font-weight="600">+364.9k added</tspan>, <tspan fill="#F85149" font-weight="600">-26.5k removed</tspan></text>
+    <text x="26" y="148">± <tspan dx="6" fill="#3FB950" font-weight="600">+364.5k added</tspan>, <tspan fill="#F85149" font-weight="600">-26.4k removed</tspan></text>
   </g>
 
   <!-- Account Overview Right Sub-column -->
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="248" y="58">⚡ <tspan dx="4">1116 Total Contributions</tspan></text>
-    <text x="248" y="80">📈 <tspan dx="4">1074 in Last 12 Months</tspan></text>
-    <text x="248" y="104">🔀 <tspan dx="4">229 Issues &amp; Pull Requests</tspan></text>
+    <text x="248" y="58">⚡ <tspan dx="4">1120 Total Contributions</tspan></text>
+    <text x="248" y="80">📈 <tspan dx="4">1078 in Last 12 Months</tspan></text>
+    <text x="248" y="104">🔀 <tspan dx="4">231 Issues &amp; Pull Requests</tspan></text>
     <text x="248" y="126">⭐ <tspan dx="4">7 Stargazers · 🍴 1 Active Forks</tspan></text>
     <text x="248" y="148">🌍 <tspan dx="4">Poland (Europe/Warsaw)</tspan></text>
   </g>
@@ -99,12 +99,12 @@
       <text x="236.6" y="311.0" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">3</text>
       <text x="236.6" y="335" text-anchor="middle" class="mono" font-size="8" fill="#565F89">12</text>
       <rect x="249.6" y="264.0" width="8.4" height="58" rx="2.5" fill="#131622" />
-      <rect x="249.6" y="298.8" width="8.4" height="23.2" rx="2.5" fill="#006D32" />
-      <text x="253.8" y="294.8" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">10</text>
+      <rect x="249.6" y="296.5" width="8.4" height="25.5" rx="2.5" fill="#26A641" />
+      <text x="253.8" y="292.5" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">11</text>
       <text x="253.8" y="335" text-anchor="middle" class="mono" font-size="8" fill="#565F89">13</text>
       <rect x="266.8" y="264.0" width="8.4" height="58" rx="2.5" fill="#131622" />
-      <rect x="266.8" y="277.9" width="8.4" height="44.1" rx="2.5" fill="#39D353" />
-      <text x="271.0" y="273.9" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">19</text>
+      <rect x="266.8" y="280.2" width="8.4" height="41.8" rx="2.5" fill="#26A641" />
+      <text x="271.0" y="276.2" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">18</text>
       <text x="271.0" y="335" text-anchor="middle" class="mono" font-size="8" fill="#565F89">14</text>
       <rect x="284.0" y="264.0" width="8.4" height="58" rx="2.5" fill="#131622" />
       <rect x="284.0" y="284.9" width="8.4" height="37.1" rx="2.5" fill="#26A641" />
@@ -148,8 +148,8 @@
 
   
       <rect x="28" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="28" y="432.5" width="11" height="15.5" rx="3" fill="#006D32" />
-      <text x="33.5" y="428.5" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">88</text>
+      <rect x="28" y="431.7" width="11" height="16.3" rx="3" fill="#006D32" />
+      <text x="33.5" y="427.7" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">92</text>
       <text x="33.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Sun</text>
       <rect x="55" y="398" width="11" height="50" rx="3" fill="#131622" />
       <rect x="55" y="419.7" width="11" height="28.3" rx="3" fill="#26A641" />
@@ -238,9 +238,9 @@
   <text x="476" y="31" class="sans" font-size="14" font-weight="700" fill="#58A6FF">📅 Contributions calendar</text>
 
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">1 day</tspan></tspan></text>
+    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">2 days</tspan></tspan></text>
     <text x="698" y="82">🏆 <tspan dx="4">Best streak: <tspan font-weight="700" fill="#58A6FF">11 days</tspan></tspan></text>
-    <text x="698" y="104">📈 <tspan dx="4">~2.94 commits / day</tspan></text>
+    <text x="698" y="104">📈 <tspan dx="4">~2.95 commits / day</tspan></text>
   </g>
 
   <g>
@@ -418,7 +418,7 @@
     <polygon points="644.0,180.2 650.0,183.6 650.0,185.2 644.0,181.8" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,183.6 656.0,180.2 656.0,181.8 650.0,185.2" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,176.8 656.0,180.2 650.0,183.6 644.0,180.2" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="656.0,180.2 662.0,183.6 662.0,185.2 656.0,181.8" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,183.6 668.0,180.2 668.0,181.8 662.0,185.2" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,176.8 668.0,180.2 662.0,183.6 656.0,180.2" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="668.0,180.2 674.0,183.6 674.0,185.2 668.0,181.8" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="674.0,183.6 680.0,180.2 680.0,181.8 674.0,185.2" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="674.0,176.8 680.0,180.2 674.0,183.6 668.0,180.2" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
-    <polygon points="680.0,180.2 686.0,183.6 686.0,185.2 680.0,181.8" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="686.0,183.6 692.0,180.2 692.0,181.8 686.0,185.2" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="686.0,176.8 692.0,180.2 686.0,183.6 680.0,180.2" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="680.0,173.0 686.0,176.4 686.0,185.2 680.0,181.8" fill="#1B772E" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="686.0,176.4 692.0,173.0 692.0,181.8 686.0,185.2" fill="#135420" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="686.0,169.6 692.0,173.0 686.0,176.4 680.0,173.0" fill="#239A3B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="614.0,169.2 620.0,172.6 620.0,188.6 614.0,185.2" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="620.0,172.6 626.0,169.2 626.0,185.2 620.0,188.6" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="620.0,165.8 626.0,169.2 620.0,172.6 614.0,169.2" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="626.0,183.6 632.0,187.0 632.0,188.6 626.0,185.2" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="632.0,187.0 638.0,183.6 638.0,185.2 632.0,188.6" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="632.0,180.2 638.0,183.6 632.0,187.0 626.0,183.6" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="638.0,169.2 644.0,172.6 644.0,188.6 638.0,185.2" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,172.6 650.0,169.2 650.0,185.2 644.0,188.6" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,165.8 650.0,169.2 644.0,172.6 638.0,169.2" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
@@ -523,28 +523,28 @@
   <text x="476" y="466" class="sans" font-size="14" font-weight="700" fill="#58A6FF">🎟️ Follow-up of issues and pull requests</text>
 
   <!-- Issues Follow-up -->
-  <text x="476" y="498" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Issues <tspan fill="#8B949E" font-weight="400" font-size="11">(117 total)</tspan></text>
-  <text x="874" y="498" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">79% resolved</text>
+  <text x="476" y="498" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Issues <tspan fill="#8B949E" font-weight="400" font-size="11">(118 total)</tspan></text>
+  <text x="874" y="498" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">80% resolved</text>
   
   <clipPath id="issuesClip">
     <rect x="476" y="514" width="398" height="10" rx="5" />
   </clipPath>
   <rect x="476" y="514" width="398" height="10" rx="5" fill="#161B22" />
   <g clip-path="url(#issuesClip)">
-    <rect x="476.0" y="514" width="81.6" height="10" fill="#238636" />
-    <rect x="557.6" y="514" width="316.4" height="10" fill="#8957E5" />
+    <rect x="476.0" y="514" width="80.9" height="10" fill="#238636" />
+    <rect x="556.9" y="514" width="317.1" height="10" fill="#8957E5" />
   </g>
   <g transform="translate(476, 540)" class="sans" font-size="11" fill="#8B949E">
     <circle cx="5" cy="-4" r="4" fill="#238636" />
     <text x="14" y="0"><tspan fill="#C9D1D9" font-weight="600">24</tspan> Open</text>
     <circle cx="95" cy="-4" r="4" fill="#8957E5" />
-    <text x="104" y="0"><tspan fill="#C9D1D9" font-weight="600">93</tspan> Closed / Completed</text>
+    <text x="104" y="0"><tspan fill="#C9D1D9" font-weight="600">94</tspan> Closed / Completed</text>
     <circle cx="245" cy="-4" r="4" fill="#30363D" />
     <text x="254" y="0"><tspan fill="#C9D1D9" font-weight="600">0</tspan> Skipped</text>
   </g>
 
   <!-- Pull Requests Follow-up -->
-  <text x="476" y="576" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Pull requests <tspan fill="#8B949E" font-weight="400" font-size="11">(112 total)</tspan></text>
+  <text x="476" y="576" class="sans" font-size="12" font-weight="600" fill="#C9D1D9">Pull requests <tspan fill="#8B949E" font-weight="400" font-size="11">(113 total)</tspan></text>
   <text x="874" y="576" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">98% merged</text>
   
   <clipPath id="prsClip">
@@ -553,14 +553,14 @@
   <rect x="476" y="592" width="398" height="10" rx="5" fill="#161B22" />
   <g clip-path="url(#prsClip)">
     <rect x="476.0" y="592" width="4.0" height="10" fill="#238636" />
-    <rect x="480.0" y="592" width="390.9" height="10" fill="#8957E5" />
-    <rect x="870.9" y="592" width="3.1" height="10" fill="#DA3633" />
+    <rect x="480.0" y="592" width="391.0" height="10" fill="#8957E5" />
+    <rect x="871.0" y="592" width="3.0" height="10" fill="#DA3633" />
   </g>
   <g transform="translate(476, 618)" class="sans" font-size="11" fill="#8B949E">
     <circle cx="5" cy="-4" r="4" fill="#238636" />
     <text x="14" y="0"><tspan fill="#C9D1D9" font-weight="600">1</tspan> Open</text>
     <circle cx="95" cy="-4" r="4" fill="#8957E5" />
-    <text x="104" y="0"><tspan fill="#C9D1D9" font-weight="600">110</tspan> Merged</text>
+    <text x="104" y="0"><tspan fill="#C9D1D9" font-weight="600">111</tspan> Merged</text>
     <circle cx="195" cy="-4" r="4" fill="#DA3633" />
     <text x="204" y="0"><tspan fill="#C9D1D9" font-weight="600">1</tspan> Closed</text>
     <circle cx="285" cy="-4" r="4" fill="#30363D" />
