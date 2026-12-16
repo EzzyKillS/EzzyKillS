@@ -27,13 +27,13 @@
     <text x="26" y="80">👥 <tspan dx="4">Followed by 2 users</tspan></text>
     <text x="26" y="104" fill="#58A6FF" font-weight="600">📦 <tspan dx="4">11 Repositories (Public &amp; Private)</tspan></text>
     <text x="26" y="126">🏷️ <tspan dx="4">31 Releases · 246 MB Storage</tspan></text>
-    <text x="26" y="148">± <tspan dx="6" fill="#3FB950" font-weight="600">+467.7k added</tspan>, <tspan fill="#F85149" font-weight="600">-40.3k removed</tspan></text>
+    <text x="26" y="148">± <tspan dx="6" fill="#3FB950" font-weight="600">+468.8k added</tspan>, <tspan fill="#F85149" font-weight="600">-41.8k removed</tspan></text>
   </g>
 
   <!-- Account Overview Right Sub-column -->
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="248" y="58">⚡ <tspan dx="4">1177 Total Contributions</tspan></text>
-    <text x="248" y="80">📈 <tspan dx="4">1134 in Last 12 Months</tspan></text>
+    <text x="248" y="58">⚡ <tspan dx="4">1178 Total Contributions</tspan></text>
+    <text x="248" y="80">📈 <tspan dx="4">1135 in Last 12 Months</tspan></text>
     <text x="248" y="104">🔀 <tspan dx="4">243 Issues &amp; Pull Requests</tspan></text>
     <text x="248" y="126">⭐ <tspan dx="4">7 Stargazers · 🍴 1 Active Forks</tspan></text>
     <text x="248" y="148">🌍 <tspan dx="4">Poland (Europe/Warsaw)</tspan></text>
@@ -95,8 +95,8 @@
       <text x="219.4" y="303.1" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">10</text>
       <text x="219.4" y="335" text-anchor="middle" class="mono" font-size="8" fill="#565F89">11</text>
       <rect x="232.4" y="264.0" width="8.4" height="58" rx="2.5" fill="#131622" />
-      <rect x="232.4" y="313.1" width="8.4" height="8.9" rx="2.5" fill="#006D32" />
-      <text x="236.6" y="309.1" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">6</text>
+      <rect x="232.4" y="311.6" width="8.4" height="10.4" rx="2.5" fill="#006D32" />
+      <text x="236.6" y="307.6" text-anchor="middle" class="mono" font-size="7.5" fill="#7D8590">7</text>
       <text x="236.6" y="335" text-anchor="middle" class="mono" font-size="8" fill="#565F89">12</text>
       <rect x="249.6" y="264.0" width="8.4" height="58" rx="2.5" fill="#131622" />
       <rect x="249.6" y="311.6" width="8.4" height="10.4" rx="2.5" fill="#006D32" />
@@ -160,8 +160,8 @@
       <text x="87.5" y="401.6" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">240</text>
       <text x="87.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Tue</text>
       <rect x="109" y="398" width="11" height="50" rx="3" fill="#131622" />
-      <rect x="109" y="436.9" width="11" height="11.1" rx="3" fill="#006D32" />
-      <text x="114.5" y="432.9" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">63</text>
+      <rect x="109" y="436.7" width="11" height="11.3" rx="3" fill="#006D32" />
+      <text x="114.5" y="432.7" text-anchor="middle" class="mono" font-size="8" fill="#7D8590">64</text>
       <text x="114.5" y="461" text-anchor="middle" class="sans" font-size="8.5" fill="#565F89">Wed</text>
       <rect x="136" y="398" width="11" height="50" rx="3" fill="#131622" />
       <rect x="136" y="419.7" width="11" height="28.3" rx="3" fill="#26A641" />
@@ -178,11 +178,11 @@
   
       <text x="234" y="398" class="sans" font-size="10.5" fill="#A9B1D6">Dart</text>
       <rect x="298" y="390" width="124" height="6.5" rx="3" fill="#131622" />
-      <rect x="298" y="390" width="41.7" height="6.5" rx="3" fill="#00B4AB" />
+      <rect x="298" y="390" width="41.6" height="6.5" rx="3" fill="#00B4AB" />
       <text x="436" y="398" text-anchor="end" class="mono" font-size="9.5" fill="#7D8590">34%</text>
       <text x="234" y="421" class="sans" font-size="10.5" fill="#A9B1D6">JavaScript</text>
       <rect x="298" y="413" width="124" height="6.5" rx="3" fill="#131622" />
-      <rect x="298" y="413" width="40.3" height="6.5" rx="3" fill="#F7DF1E" />
+      <rect x="298" y="413" width="40.2" height="6.5" rx="3" fill="#F7DF1E" />
       <text x="436" y="421" text-anchor="end" class="mono" font-size="9.5" fill="#7D8590">32%</text>
       <text x="234" y="444" class="sans" font-size="10.5" fill="#A9B1D6">TypeScript</text>
       <rect x="298" y="436" width="124" height="6.5" rx="3" fill="#131622" />
@@ -194,10 +194,10 @@
   <!-- PLUGIN: Steam (steam) -->
   <text x="26" y="498" class="sans" font-size="14" font-weight="700" fill="#58A6FF">🕹️ Steam — EzzyKillS</text>
   <rect x="350" y="482" width="88" height="22" rx="11" fill="#1B2838" stroke="#66C0F4" stroke-width="1" />
-  <text x="394" y="497" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#66C0F4">LEVEL 26</text>
+  <text x="394" y="497" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#66C0F4">LEVEL 27</text>
 
   <text x="26" y="520" class="sans" font-size="11" fill="#8B949E">
-    🏆 <tspan fill="#C9D1D9" font-weight="600">19</tspan> Badges   ·   🎖️ <tspan fill="#C9D1D9" font-weight="600">29</tspan> Awards   ·   🎒 <tspan fill="#66C0F4" font-weight="600">155</tspan> CS2 Showcase Items   ·   🛡️ <tspan fill="#3FB950">VAC Clean</tspan>
+    🏆 <tspan fill="#C9D1D9" font-weight="600">20</tspan> Badges   ·   🎖️ <tspan fill="#C9D1D9" font-weight="600">29</tspan> Awards   ·   🎒 <tspan fill="#66C0F4" font-weight="600">155</tspan> CS2 Showcase Items   ·   🛡️ <tspan fill="#3FB950">VAC Clean</tspan>
   </text>
 
   <!-- Steam Game 1: Counter-Strike 2 -->
@@ -238,7 +238,7 @@
   <text x="476" y="31" class="sans" font-size="14" font-weight="700" fill="#58A6FF">📅 Contributions calendar</text>
 
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">1 day</tspan></tspan></text>
+    <text x="698" y="60">🔥 <tspan dx="4">Current streak: <tspan font-weight="700" fill="#39D353">2 days</tspan></tspan></text>
     <text x="698" y="82">🏆 <tspan dx="4">Best streak: <tspan font-weight="700" fill="#58A6FF">11 days</tspan></tspan></text>
     <text x="698" y="104">📈 <tspan dx="4">~3.11 commits / day</tspan></text>
   </g>
@@ -433,7 +433,7 @@
     <polygon points="626.0,176.0 632.0,179.4 632.0,195.4 626.0,192.0" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="632.0,179.4 638.0,176.0 638.0,192.0 632.0,195.4" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="632.0,172.6 638.0,176.0 632.0,179.4 626.0,176.0" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="638.0,190.4 644.0,193.8 644.0,195.4 638.0,192.0" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,193.8 650.0,190.4 650.0,192.0 644.0,195.4" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="644.0,187.0 650.0,190.4 644.0,193.8 638.0,190.4" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="650.0,176.0 656.0,179.4 656.0,195.4 650.0,192.0" fill="#3EC458" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="656.0,179.4 662.0,176.0 662.0,192.0 656.0,195.4" fill="#2BA042" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="656.0,172.6 662.0,176.0 656.0,179.4 650.0,176.0" fill="#56F573" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
-    <polygon points="662.0,190.4 668.0,193.8 668.0,195.4 662.0,192.0" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="668.0,193.8 674.0,190.4 674.0,192.0 668.0,195.4" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="668.0,187.0 674.0,190.4 668.0,193.8 662.0,190.4" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="662.0,186.8 668.0,190.2 668.0,195.4 662.0,192.0" fill="#12471D" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="668.0,190.2 674.0,186.8 674.0,192.0 668.0,195.4" fill="#0C3214" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="668.0,183.4 674.0,186.8 668.0,190.2 662.0,186.8" fill="#196127" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="632.0,190.2 638.0,193.6 638.0,198.8 632.0,195.4" fill="#12471D" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="638.0,193.6 644.0,190.2 644.0,195.4 638.0,198.8" fill="#0C3214" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="638.0,186.8 644.0,190.2 638.0,193.6 632.0,190.2" fill="#196127" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="644.0,181.8 650.0,185.2 650.0,198.8 644.0,195.4" fill="#2CA642" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,185.2 656.0,181.8 656.0,195.4 650.0,198.8" fill="#1F7C31" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="650.0,178.4 656.0,181.8 650.0,185.2 644.0,181.8" fill="#39D353" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
     <polygon points="656.0,193.8 662.0,197.2 662.0,198.8 656.0,195.4" fill="#191D2B" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,197.2 668.0,193.8 668.0,195.4 662.0,198.8" fill="#131722" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" /><polygon points="662.0,190.4 668.0,193.8 662.0,197.2 656.0,193.8" fill="#212636" stroke="#0D1117" stroke-width="0.5" stroke-linejoin="round" />
@@ -466,10 +466,10 @@
   </clipPath>
   <rect x="476" y="286" width="398" height="10" rx="5" fill="#161B22" />
   <g clip-path="url(#rLangClip)">
-    <rect x="476.0" y="286" width="134.1" height="10" fill="#00B4AB" />
-    <rect x="610.1" y="286" width="129.6" height="10" fill="#F7DF1E" />
-    <rect x="739.7" y="286" width="67.6" height="10" fill="#3178C6" />
-    <rect x="807.3" y="286" width="61.6" height="10" fill="#239120" />
+    <rect x="476.0" y="286" width="133.9" height="10" fill="#00B4AB" />
+    <rect x="609.9" y="286" width="129.4" height="10" fill="#F7DF1E" />
+    <rect x="739.3" y="286" width="67.5" height="10" fill="#3178C6" />
+    <rect x="806.8" y="286" width="62.1" height="10" fill="#239120" />
     <rect x="868.9" y="286" width="4.0" height="10" fill="#A97BFF" />
     <rect x="872.9" y="286" width="2.0" height="10" fill="#DEA584" />
   </g>
@@ -479,14 +479,14 @@
       <text x="15" y="0" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Dart</text>
       <text x="192" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#A9B1D6">1.3 MB · 33.6%</text>
       <rect x="0" y="7" width="192" height="4.5" rx="2.2" fill="#131622" />
-      <rect x="0" y="7" width="64.6" height="4.5" rx="2.2" fill="#00B4AB" />
+      <rect x="0" y="7" width="64.5" height="4.5" rx="2.2" fill="#00B4AB" />
     </g>
     <g transform="translate(680, 320)">
       <circle cx="5" cy="-4" r="4.5" fill="#F7DF1E" />
       <text x="15" y="0" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">JavaScript</text>
-      <text x="192" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#A9B1D6">1.3 MB · 32.5%</text>
+      <text x="192" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#A9B1D6">1.3 MB · 32.4%</text>
       <rect x="0" y="7" width="192" height="4.5" rx="2.2" fill="#131622" />
-      <rect x="0" y="7" width="62.4" height="4.5" rx="2.2" fill="#F7DF1E" />
+      <rect x="0" y="7" width="62.3" height="4.5" rx="2.2" fill="#F7DF1E" />
     </g>
     <g transform="translate(476, 356)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178C6" />
@@ -498,9 +498,9 @@
     <g transform="translate(680, 356)">
       <circle cx="5" cy="-4" r="4.5" fill="#239120" />
       <text x="15" y="0" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">C#</text>
-      <text x="192" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#A9B1D6">610 kB · 15.4%</text>
+      <text x="192" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#A9B1D6">616 kB · 15.6%</text>
       <rect x="0" y="7" width="192" height="4.5" rx="2.2" fill="#131622" />
-      <rect x="0" y="7" width="29.7" height="4.5" rx="2.2" fill="#239120" />
+      <rect x="0" y="7" width="29.9" height="4.5" rx="2.2" fill="#239120" />
     </g>
     <g transform="translate(476, 392)">
       <circle cx="5" cy="-4" r="4.5" fill="#A97BFF" />
