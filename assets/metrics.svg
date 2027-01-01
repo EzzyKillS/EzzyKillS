@@ -23,7 +23,7 @@
 
   <!-- Account Overview Left Sub-column -->
   <g class="sans" font-size="12" fill="#C9D1D9">
-    <text x="26" y="58">🕒 <tspan dx="4">Joined GitHub 6 years ago</tspan></text>
+    <text x="26" y="58">🕒 <tspan dx="4">Joined GitHub 7 years ago</tspan></text>
     <text x="26" y="80">👥 <tspan dx="4">Followed by 2 users</tspan></text>
     <text x="26" y="104" fill="#58A6FF" font-weight="600">📦 <tspan dx="4">11 Repositories (Public &amp; Private)</tspan></text>
     <text x="26" y="126">🏷️ <tspan dx="4">31 Releases · 246 MB Storage</tspan></text>
